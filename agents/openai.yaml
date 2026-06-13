@@ -1,0 +1,6 @@
+interface:
+  display_name: "紫绿小章鱼配图"
+  short_description: "为中文文章生成水彩手绘、紫绿小章鱼 IP 风格的正文配图资产"
+  default_prompt: "Use $opus-coral-illustrations 为这篇中文文章设计并生成几张紫绿小章鱼正文配图。"
+policy:
+  allow_implicit_invocation: true
